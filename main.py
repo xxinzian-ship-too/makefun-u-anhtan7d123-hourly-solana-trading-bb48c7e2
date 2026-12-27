@@ -23,6 +23,9 @@ import risk_sizing
 
 # Advisory sanity check only; core trading logic below is unchanged.
 _RISK_STOP_SANITY = risk_sizing.stop_price(100.0, 0.09)
+import strategy_notes
+
+_STRATEGY_SANITY = strategy_notes.stop_price(100.0, 0.09)
 
 FAST, SLOW, MOM = 8, 24, 16
 STOP, TRAIL, TAKE = 0.09, 0.05, 0.20
